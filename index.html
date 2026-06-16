@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO básico -->
+  <title>K'ramba — Cocina Peruana Contemporánea | Piura</title>
+  <meta name="description" content="Restaurante de cocina peruana contemporánea en Piura. Sabores auténticos, ingredientes locales y una experiencia que te arranca un ¡caramba!">
+  <meta name="theme-color" content="#100e08">
+
+  <!-- Open Graph (vista previa en redes sociales) -->
+  <meta property="og:title"       content="K'ramba — Cocina Peruana">
+  <meta property="og:description" content="Sabores que te harán exclamar. Restaurante peruano contemporáneo en Piura.">
+  <meta property="og:type"        content="restaurant">
+  <meta property="og:locale"      content="es_PE">
+
+  <!-- Fuentes de Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Hoja de estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVEGACIÓN
+  ============================================================ -->
+  <nav>
+    <a href="#inicio" class="nav-logo">K<span>'ramba</span></a>
+    <ul class="nav-links">
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#menu">Menú</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#reservas" class="nav-cta">Reservar</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Cocina Peruana Contemporánea</p>
+      <h1 class="hero-title">K<span class="apostrophe">'</span>ramba</h1>
+      <p class="hero-subtitle">— Sabores que te harán exclamar —</p>
+      <div class="hero-divider"></div>
+      <p class="hero-desc">
+        Donde la tradición peruana se encuentra con el fuego de lo contemporáneo.
+        Cada plato, una historia. Cada bocado, una sorpresa.
+      </p>
+      <a href="#reservas" class="btn-primary">Reservar mesa</a>
+      <a href="#menu"     class="btn-ghost">Ver menú</a>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Descubrir</span>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       NOSOTROS
+  ============================================================ -->
+  <section class="about" id="nosotros">
+
+    <!-- Tarjeta visual -->
+    <div class="about-image-area">
+      <div class="about-card">
+        <div class="about-visual" aria-hidden="true">K'</div>
+        <blockquote class="about-quote">
+          "La cocina peruana es la más compleja y deliciosa del mundo.
+           En K'ramba, la servimos con el alma del Perú."
+          <cite class="about-quote-author">— Chef Marco Reátegui</cite>
+        </blockquote>
+      </div>
+      <div class="about-badge" aria-label="10 años de trayectoria">
+        <span>10</span>
+        <span>años</span>
+      </div>
+    </div>
+
+    <!-- Texto -->
+    <div class="about-text">
+      <p class="section-label">Nuestra historia</p>
+      <h2 class="section-title">
+        Tradición que<br>
+        <em style="font-style: italic; color: var(--gold-light);">sorprende</em>
+      </h2>
+      <p class="about-body">
+        K'ramba nació de una obsesión: rescatar los sabores profundos de la cocina
+        peruana y presentarlos con una mirada nueva. Trabajamos con productores
+        locales, especias tradicionales y técnicas que respetan el origen de cada
+        ingrediente.
+      </p>
+      <p class="about-body" style="margin-top: 1rem;">
+        Nuestro nombre lo dice todo — aquí la experiencia te arranca un ¡caramba!
+        de los labios. Eso es exactamente lo que buscamos cada noche.
+      </p>
+
+      <div class="about-stats">
+        <div>
+          <div class="stat-number">43+</div>
+          <div class="stat-label">Platos en carta</div>
+        </div>
+        <div>
+          <div class="stat-number">12</div>
+          <div class="stat-label">Productores locales</div>
+        </div>
+        <div>
+          <div class="stat-number">∞</div>
+          <div class="stat-label">Sabores por descubrir</div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ============================================================
+       MENÚ
+  ============================================================ -->
+  <section class="menu" id="menu">
+
+    <div class="menu-header">
+      <div>
+        <p class="section-label">Lo que servimos</p>
+        <h2 class="section-title">Nuestra carta</h2>
+      </div>
+
+      <!-- Tabs: data-section vincula con el id del grid -->
+      <div class="menu-tabs" role="tablist" aria-label="Categorías del menú">
+        <div class="menu-tab" role="tab" data-section="entradas" tabindex="0">Entradas</div>
+        <div class="menu-tab" role="tab" data-section="fondos"   tabindex="0">Fondos</div>
+        <div class="menu-tab" role="tab" data-section="postres"  tabindex="0">Postres</div>
+      </div>
+    </div>
+
+    <!-- ── ENTRADAS ── -->
+    <div class="menu-grid" id="menu-entradas" role="tabpanel">
+
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Ceviche Clásico</div>
+          <div class="menu-item-desc">Corvina fresca, leche de tigre, ají limo, choclo y camote</div>
+          <span class="menu-item-tag">Imprescindible</span>
+        </div>
+        <div class="menu-item-price">S/ 42</div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Tiradito de Rocoto</div>
+          <div class="menu-item-desc">Lenguado en láminas, crema de rocoto, crocante de quinua</div>
+        </div>
+        <div class="menu-item-price">S/ 48</div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Causita K'ramba</div>
+          <div class="menu-item-desc">Papa amarilla, ají amarillo, tres rellenos de la casa</div>
+          <span class="menu-item-tag">Firma del chef</span>
+        </div>
+        <div class="menu-item-price">S/ 38</div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Anticuchos de Corazón</div>
+          <div class="menu-item-desc">Corazón de res marinado, ají panca, picarones de yuca</div>
+        </div>
+        <div class="menu-item-price">S/ 34</div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Conchitas a la Parmesana</div>
+          <div class="menu-item-desc">Vieiras gratinadas, mantequilla de hierba santa, limón</div>
+        </div>
+        <div class="menu-item-price">S/ 52</div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Ocopa Arequipeña</div>
+          <div class="menu-item-desc">Papas nativas, huancaína verde, huevo, aceitunas</div>
+          <span class="menu-item-tag">Vegetariano</span>
+        </div>
+        <div class="menu-item-price">S/ 28</div>
+      </div>
+
+    </div><!-- /menu-entradas -->
+
+    <!-- ── FONDOS ── -->
+    <div class="menu-grid" id="menu-fondos" role="tabpanel" style="display: none;">
+
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Lomo Saltado Clásico</div>
+          <div class="menu-item-desc">Lomo fino, tomate, cebolla roja, papas doradas, arroz</div>
+          <span class="menu-item-tag">Imprescindible</span>
+        </div>
+        <div class="menu-item-price">S/ 62</div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Ají de Gallina Negro</div>
+          <div class="menu-item-desc">Gallina deshilachada, ají amarillo, pan, huevo, variante al huacatay</div>
+          <span class="menu-item-tag">Firma del chef</span>
+        </div>
+        <div class="menu-item-price">S/ 54</div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Sudado de Pescado</div>
+          <div class="menu-item-desc">Pescado del día, caldo de chicha de jora, ají panca, yuca</div>
+        </div>
+        <div class="menu-item-price">S/ 68</div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Seco de Cordero</div>
+          <div class="menu-item-desc">Cordero a la cilantrada, cancha serrana, frijoles</div>
+        </div>
+        <div class="menu-item-price">S/ 72</div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Arroz Marino con Maíz</div>
+          <div class="menu-item-desc">Langostinos, arroz negro con tinta, maíz morado, leche de coco</div>
+          <span class="menu-item-tag">Especial de mar</span>
+        </div>
+        <div class="menu-item-price">S/ 78</div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Tacu Tacu Vegetal</div>
+          <div class="menu-item-desc">Frijoles, arroz, vegetales de temporada, salsa criolla</div>
+          <span class="menu-item-tag">Vegetariano</span>
+        </div>
+        <div class="menu-item-price">S/ 46</div>
+      </div>
+
+    </div><!-- /menu-fondos -->
+
+    <!-- ── POSTRES ── -->
+    <div class="menu-grid" id="menu-postres" role="tabpanel" style="display: none;">
+
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Suspiro Limeño</div>
+          <div class="menu-item-desc">Dulce de leche, merengue italiano con oporto, canela</div>
+          <span class="menu-item-tag">Firma del chef</span>
+        </div>
+        <div class="menu-item-price">S/ 26</div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Tres Leches de Lúcuma</div>
+          <div class="menu-item-desc">Bizcocho empapado, crema de lúcuma, dulce de manjar</div>
+          <span class="menu-item-tag">Imprescindible</span>
+        </div>
+        <div class="menu-item-price">S/ 28</div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Picarones con Miel</div>
+          <div class="menu-item-desc">Buñuelos de zapallo, miel de chancaca, anís estrellado</div>
+        </div>
+        <div class="menu-item-price">S/ 22</div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Chocolate Amazónico</div>
+          <div class="menu-item-desc">Fondant de cacao nativo, helado de maracuyá, sal de maras</div>
+        </div>
+        <div class="menu-item-price">S/ 32</div>
+      </div>
+
+    </div><!-- /menu-postres -->
+
+  </section>
+
+
+  <!-- ============================================================
+       EXPERIENCIA
+  ============================================================ -->
+  <div class="experience" id="experiencia">
+
+    <div class="exp-card">
+      <div class="exp-icon" aria-hidden="true">🌿</div>
+      <h3 class="exp-title">Ingredientes vivos</h3>
+      <p class="exp-desc">
+        Trabajamos directamente con comunidades de agricultores del norte del Perú.
+        Cada ingrediente llega en su punto justo.
+      </p>
+    </div>
+
+    <div class="exp-card">
+      <div class="exp-icon" aria-hidden="true">🔥</div>
+      <h3 class="exp-title">Técnica y alma</h3>
+      <p class="exp-desc">
+        Nuestro equipo combina métodos ancestrales con cocina contemporánea.
+        La olla de barro convive con las brasas modernas.
+      </p>
+    </div>
+
+    <div class="exp-card">
+      <div class="exp-icon" aria-hidden="true">🫙</div>
+      <h3 class="exp-title">Carta de piscos</h3>
+      <p class="exp-desc">
+        Más de 30 piscos seleccionados y cócteles diseñados para maridar con cada
+        plato. La experiencia completa.
+      </p>
+    </div>
+
+  </div>
+
+
+  <!-- ============================================================
+       RESERVAS
+  ============================================================ -->
+  <section class="reservation" id="reservas">
+    <div class="reservation-content">
+      <p class="section-label">Únete a nosotros</p>
+      <h2 class="section-title">Reserva tu mesa</h2>
+      <p class="reservation-desc">
+        Abierto de martes a domingo, mediodía y noche.<br>
+        Para grupos de más de 8 personas, contáctanos directamente.
+      </p>
+
+      <div class="reservation-form" role="form" aria-label="Formulario de reserva">
+        <input type="text"   placeholder="Tu nombre"  aria-label="Nombre completo">
+        <input type="date"   style="color-scheme: dark;" aria-label="Fecha de reserva">
+        <input type="number" placeholder="Personas" min="1" max="20"
+               style="max-width: 120px;" aria-label="Número de personas">
+        <button type="button">Reservar →</button>
+      </div>
+
+      <!-- Mensaje de feedback del formulario -->
+      <p id="reservation-msg" style="
+        margin-top: 1.2rem;
+        font-size: 0.85rem;
+        min-height: 1.4em;
+        transition: opacity 0.4s;
+        opacity: 0;
+      "></p>
+
+      <p class="reservation-note">
+        ¿Prefieres llamarnos?
+        <a href="tel:+51999000000">(+51) 999 000 000</a>
+        · También via <a href="https://wa.me/51999000000" target="_blank" rel="noopener">WhatsApp</a>
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer>
+
+    <div class="footer-brand">
+      <a href="#inicio" class="nav-logo">K<span style="color: var(--cream); font-style: italic;">'ramba</span></a>
+      <p class="footer-tagline">
+        Cocina peruana contemporánea en el corazón de Piura.
+        Sabores que no olvidarás.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Visítanos</h4>
+      <ul>
+        <li>Av. La Marina 420</li>
+        <li>Piura, Perú</li>
+        <li class="highlight">Mar–Dom 12:00–22:00</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Menú</h4>
+      <ul>
+        <li>Entradas</li>
+        <li>Fondos</li>
+        <li>Postres</li>
+        <li>Carta de piscos</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Restaurante</h4>
+      <ul>
+        <li>Nosotros</li>
+        <li>El chef</li>
+        <li>Eventos privados</li>
+        <li>Contacto</li>
+      </ul>
+    </div>
+
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 K'ramba. Todos los derechos reservados.</span>
+      <div class="footer-socials">
+        <a href="#" aria-label="Instagram de K'ramba">Instagram</a>
+        <a href="#" aria-label="Facebook de K'ramba">Facebook</a>
+        <a href="#" aria-label="K'ramba en TripAdvisor">TripAdvisor</a>
+      </div>
+    </div>
+
+  </footer>
+
+
+  <!-- Script al final del body para no bloquear el render -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
